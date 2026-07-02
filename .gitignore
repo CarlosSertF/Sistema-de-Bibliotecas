@@ -1,0 +1,16 @@
+# Pastas de dependências
+node_modules/
+backend-biblioteca/node_modules/
+frontend-biblioteca/node_modules/
+
+# Variáveis de ambiente (IMPORTANTÍSSIMO)
+.env
+.env.*
+
+# Pastas de build
+dist/
+build/
+
+# Logs e arquivos de sistema
+*.log
+.DS_Store
